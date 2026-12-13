@@ -3,3 +3,4 @@
 *.pdf binary
 .gitattributes text eol=lf
 .gitignore text eol=lf
+lean/** text eol=lf

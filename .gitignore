@@ -4,3 +4,5 @@
 /manuscript/*.synctex.gz
 /manuscript/*.toc
 /manuscript/*.xdv
+/lean/.lake/
+/lean/__pycache__/

@@ -1,0 +1,12 @@
+name = "total_coloring"
+version = "0.1.0"
+defaultTargets = ["TotalColoring"]
+
+[[require]]
+name = "conformability"
+git = "https://github.com/Altifina-Dev/conformability-lean.git"
+rev = "82218031cd5cddf7e9720061a0f56093ab61151a"
+
+[[lean_lib]]
+name = "TotalColoring"
+leanOptions = { warningAsError = true }
