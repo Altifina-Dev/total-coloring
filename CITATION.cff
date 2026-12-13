@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: Please cite the paper for the mathematical result and the repository revision for the Lean formalization.
+type: software
+title: "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree (Lean formalization of Theorem 1.2)"
+repository-code: "https://github.com/Altifina-Dev/total-coloring"
+authors:
+  - given-names: Guantao
+    family-names: Chen
+  - given-names: Frederic
+    family-names: Folz
+  - given-names: Songling
+    family-names: Shan
+preferred-citation:
+  type: unpublished
+  title: "Total Coloring Conjecture Holds for Graphs with Large Constant Maximum Degree"
+  authors:
+    - given-names: Guantao
+      family-names: Chen
+    - given-names: Frederic
+      family-names: Folz
+    - given-names: Songling
+      family-names: Shan
+  year: 2026
+  month: 12
+  url: "https://github.com/Altifina-Dev/total-coloring/releases/tag/v1.0.0"
