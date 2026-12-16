@@ -1,0 +1,11 @@
+name = "multi_copies"
+version = "0.1.0"
+defaultTargets = ["MultiCopies"]
+
+[[require]]
+name = "multi_prepare"
+path = "../lean_v40_prepare"
+
+[[lean_lib]]
+name = "MultiCopies"
+leanOptions = { warningAsError = true }

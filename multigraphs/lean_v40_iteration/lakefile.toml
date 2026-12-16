@@ -1,0 +1,11 @@
+name = "multi_iteration"
+version = "0.1.0"
+defaultTargets = ["MultiIteration"]
+
+[[require]]
+name = "multi_transition"
+path = "../lean_v40_transition"
+
+[[lean_lib]]
+name = "MultiIteration"
+leanOptions = { warningAsError = true }

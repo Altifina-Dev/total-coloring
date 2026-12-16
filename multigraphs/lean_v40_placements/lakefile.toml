@@ -1,0 +1,11 @@
+name = "multi_placements"
+version = "0.1.0"
+defaultTargets = ["MultiPlacement"]
+
+[[require]]
+name = "multi_contacts"
+path = "../lean_v40_contacts"
+
+[[lean_lib]]
+name = "MultiPlacement"
+leanOptions = { warningAsError = true }

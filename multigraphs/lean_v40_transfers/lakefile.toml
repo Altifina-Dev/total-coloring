@@ -1,0 +1,11 @@
+name = "multi_transfers"
+version = "0.1.0"
+defaultTargets = ["MultiTransfer"]
+
+[[require]]
+name = "multi_paths"
+path = "../lean_v40_paths"
+
+[[lean_lib]]
+name = "MultiTransfer"
+leanOptions = { warningAsError = true }

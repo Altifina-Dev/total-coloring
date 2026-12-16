@@ -1,0 +1,11 @@
+name = "multi_incidence"
+version = "0.1.0"
+defaultTargets = ["MultiInc"]
+
+[[require]]
+name = "multi_sides"
+path = "../lean_v40_sides"
+
+[[lean_lib]]
+name = "MultiInc"
+leanOptions = { warningAsError = true }

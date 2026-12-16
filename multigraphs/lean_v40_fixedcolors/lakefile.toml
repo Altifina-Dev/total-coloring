@@ -1,0 +1,11 @@
+name = "multi_fixedcolors"
+version = "0.1.0"
+defaultTargets = ["MultiFixedColor"]
+
+[[require]]
+name = "multi_fixedtrades"
+path = "../lean_v40_fixedtrades"
+
+[[lean_lib]]
+name = "MultiFixedColor"
+leanOptions = { warningAsError = true }

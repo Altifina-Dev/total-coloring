@@ -1,0 +1,11 @@
+name = "multi_rounding"
+version = "0.1.0"
+defaultTargets = ["MultiRounding"]
+
+[[require]]
+name = "multi_distribution"
+path = "../lean_v40_distribution"
+
+[[lean_lib]]
+name = "MultiRounding"
+leanOptions = { warningAsError = true }

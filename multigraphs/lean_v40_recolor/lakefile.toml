@@ -1,0 +1,11 @@
+name = "multi_recolor"
+version = "0.1.0"
+defaultTargets = ["MultiRecolor"]
+
+[[require]]
+name = "multi_selected"
+path = "../lean_v40_selected"
+
+[[lean_lib]]
+name = "MultiRecolor"
+leanOptions = { warningAsError = true }

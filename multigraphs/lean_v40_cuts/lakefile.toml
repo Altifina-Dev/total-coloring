@@ -1,0 +1,11 @@
+name = "multi_cuts"
+version = "0.1.0"
+defaultTargets = ["MultiCut"]
+
+[[require]]
+name = "multi_reserve"
+path = "../lean_v40_reserve"
+
+[[lean_lib]]
+name = "MultiCut"
+leanOptions = { warningAsError = true }

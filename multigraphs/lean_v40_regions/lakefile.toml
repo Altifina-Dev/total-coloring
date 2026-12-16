@@ -1,0 +1,11 @@
+name = "multi_regions"
+version = "0.1.0"
+defaultTargets = ["MultiRegions"]
+
+[[require]]
+name = "multi_rows"
+path = "../lean_v40_rows"
+
+[[lean_lib]]
+name = "MultiRegions"
+leanOptions = { warningAsError = true }

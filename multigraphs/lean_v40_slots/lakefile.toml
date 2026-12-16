@@ -1,0 +1,11 @@
+name = "multi_slots"
+version = "0.1.0"
+defaultTargets = ["MultiSlot"]
+
+[[require]]
+name = "multi_incidence"
+path = "../lean_v40_incidence"
+
+[[lean_lib]]
+name = "MultiSlot"
+leanOptions = { warningAsError = true }

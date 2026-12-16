@@ -1,0 +1,11 @@
+name = "multi_holders"
+version = "0.1.0"
+defaultTargets = ["MultiHolder"]
+
+[[require]]
+name = "multi_transfers"
+path = "../lean_v40_transfers"
+
+[[lean_lib]]
+name = "MultiHolder"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,11 @@
+name = "multi_distribution"
+version = "0.1.0"
+defaultTargets = ["MultiDistribution"]
+
+[[require]]
+name = "multi_split"
+path = "../lean_v40_split"
+
+[[lean_lib]]
+name = "MultiDistribution"
+leanOptions = { warningAsError = true }

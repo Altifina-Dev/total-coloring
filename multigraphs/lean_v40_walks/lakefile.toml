@@ -1,0 +1,11 @@
+name = "multi_walks"
+version = "0.1.0"
+defaultTargets = ["MultiWalk"]
+
+[[require]]
+name = "multi_moments"
+path = "../lean_v40_moments"
+
+[[lean_lib]]
+name = "MultiWalk"
+leanOptions = { warningAsError = true }

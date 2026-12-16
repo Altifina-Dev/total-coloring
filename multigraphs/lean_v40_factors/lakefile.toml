@@ -1,0 +1,11 @@
+name = "multi_factors"
+version = "0.1.0"
+defaultTargets = ["MultiFactors"]
+
+[[require]]
+name = "multi_groupbalance"
+path = "../lean_v40_groupbalance"
+
+[[lean_lib]]
+name = "MultiFactors"
+leanOptions = { warningAsError = true }

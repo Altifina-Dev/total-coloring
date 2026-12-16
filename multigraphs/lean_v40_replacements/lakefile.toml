@@ -1,0 +1,11 @@
+name = "multi_replacements"
+version = "0.1.0"
+defaultTargets = ["MultiReplacement"]
+
+[[require]]
+name = "multi_residual"
+path = "../lean_v40_residual"
+
+[[lean_lib]]
+name = "MultiReplacement"
+leanOptions = { warningAsError = true }

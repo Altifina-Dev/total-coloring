@@ -1,0 +1,11 @@
+name = "multi_reserve"
+version = "0.1.0"
+defaultTargets = ["MultiReserve"]
+
+[[require]]
+name = "multi_steps"
+path = "../lean_v40_steps"
+
+[[lean_lib]]
+name = "MultiReserve"
+leanOptions = { warningAsError = true }

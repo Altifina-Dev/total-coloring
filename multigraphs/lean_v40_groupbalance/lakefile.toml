@@ -1,0 +1,11 @@
+name = "multi_groupbalance"
+version = "0.1.0"
+defaultTargets = ["MultiGroupBalance"]
+
+[[require]]
+name = "multi_rounding"
+path = "../lean_v40_rounding"
+
+[[lean_lib]]
+name = "MultiGroupBalance"
+leanOptions = { warningAsError = true }

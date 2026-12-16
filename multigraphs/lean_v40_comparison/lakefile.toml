@@ -1,0 +1,11 @@
+name = "multi_comparison"
+version = "0.1.0"
+defaultTargets = ["MultiComparison"]
+
+[[require]]
+name = "multi_factors"
+path = "../lean_v40_factors"
+
+[[lean_lib]]
+name = "MultiComparison"
+leanOptions = { warningAsError = true }

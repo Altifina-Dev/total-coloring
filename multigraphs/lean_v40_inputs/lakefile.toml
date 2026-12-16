@@ -1,0 +1,11 @@
+name = "multi_inputs"
+version = "0.1.0"
+defaultTargets = ["MultiInputs"]
+
+[[require]]
+name = "multi_restriction"
+path = "../lean_v40_restriction"
+
+[[lean_lib]]
+name = "MultiInputs"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,11 @@
+name = "multi_restore"
+version = "0.1.0"
+defaultTargets = ["MultiRestore"]
+
+[[require]]
+name = "multi_entry"
+path = "../lean_v40_entry"
+
+[[lean_lib]]
+name = "MultiRestore"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,11 @@
+name = "multi_transition"
+version = "0.1.0"
+defaultTargets = ["MultiTransition"]
+
+[[require]]
+name = "multi_switch"
+path = "../lean_v40_switch"
+
+[[lean_lib]]
+name = "MultiTransition"
+leanOptions = { warningAsError = true }

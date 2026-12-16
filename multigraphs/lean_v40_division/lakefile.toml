@@ -1,0 +1,11 @@
+name = "multi_division"
+version = "0.1.0"
+defaultTargets = ["MultiDivision"]
+
+[[require]]
+name = "multi_survival"
+path = "../lean_v40_survival"
+
+[[lean_lib]]
+name = "MultiDivision"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,11 @@
+name = "multi_restriction"
+version = "0.1.0"
+defaultTargets = ["MultiRestriction"]
+
+[[require]]
+name = "multi_projection"
+path = "../lean_v40_projection"
+
+[[lean_lib]]
+name = "MultiRestriction"
+leanOptions = { warningAsError = true }

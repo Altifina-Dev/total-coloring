@@ -1,0 +1,11 @@
+name = "multi_shortcuts"
+version = "0.1.0"
+defaultTargets = ["MultiShortcut"]
+
+[[require]]
+name = "multi_accounting"
+path = "../lean_v40_accounting"
+
+[[lean_lib]]
+name = "MultiShortcut"
+leanOptions = { warningAsError = true }

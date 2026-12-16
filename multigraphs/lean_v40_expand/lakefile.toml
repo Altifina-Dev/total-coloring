@@ -1,0 +1,11 @@
+name = "multi_expand"
+version = "0.1.0"
+defaultTargets = ["MultiExpand"]
+
+[[require]]
+name = "multi_early"
+path = "../lean_v40_early"
+
+[[lean_lib]]
+name = "MultiExpand"
+leanOptions = { warningAsError = true }

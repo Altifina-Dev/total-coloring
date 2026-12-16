@@ -1,0 +1,11 @@
+name = "multi_reconciled"
+version = "0.1.0"
+defaultTargets = ["MultiReconcile"]
+
+[[require]]
+name = "multi_fixedcolors"
+path = "../lean_v40_fixedcolors"
+
+[[lean_lib]]
+name = "MultiReconcile"
+leanOptions = { warningAsError = true }

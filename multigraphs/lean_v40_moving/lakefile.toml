@@ -1,0 +1,11 @@
+name = "multi_moving"
+version = "0.1.0"
+defaultTargets = ["MultiMoving"]
+
+[[require]]
+name = "multi_shortcuts"
+path = "../lean_v40_shortcuts"
+
+[[lean_lib]]
+name = "MultiMoving"
+leanOptions = { warningAsError = true }

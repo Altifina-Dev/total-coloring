@@ -1,0 +1,11 @@
+name = "multi_attach"
+version = "0.1.0"
+defaultTargets = ["MultiAttach"]
+
+[[require]]
+name = "multi_odd"
+path = "../lean_v40_odd"
+
+[[lean_lib]]
+name = "MultiAttach"
+leanOptions = { warningAsError = true }

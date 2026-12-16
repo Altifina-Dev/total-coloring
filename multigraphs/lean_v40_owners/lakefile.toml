@@ -1,0 +1,11 @@
+name = "multi_owners"
+version = "0.1.0"
+defaultTargets = ["MultiOwner"]
+
+[[require]]
+name = "multi_division"
+path = "../lean_v40_division"
+
+[[lean_lib]]
+name = "MultiOwner"
+leanOptions = { warningAsError = true }

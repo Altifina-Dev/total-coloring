@@ -1,0 +1,11 @@
+name = "multi_trades"
+version = "0.1.0"
+defaultTargets = ["MultiTrade"]
+
+[[require]]
+name = "multi_fixedlate"
+path = "../lean_v40_fixedlate"
+
+[[lean_lib]]
+name = "MultiTrade"
+leanOptions = { warningAsError = true }

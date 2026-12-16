@@ -1,0 +1,11 @@
+name = "multi_rows"
+version = "0.1.0"
+defaultTargets = ["MultiRows"]
+
+[[require]]
+name = "multi_physical"
+path = "../lean_v40_physical"
+
+[[lean_lib]]
+name = "MultiRows"
+leanOptions = { warningAsError = true }

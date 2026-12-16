@@ -1,0 +1,11 @@
+name = "multi_contacts"
+version = "0.1.0"
+defaultTargets = ["MultiContacts"]
+
+[[require]]
+name = "multi_replacements"
+path = "../lean_v40_replacements"
+
+[[lean_lib]]
+name = "MultiContacts"
+leanOptions = { warningAsError = true }

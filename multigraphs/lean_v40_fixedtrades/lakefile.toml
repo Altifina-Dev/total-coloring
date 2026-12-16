@@ -1,0 +1,11 @@
+name = "multi_fixedtrades"
+version = "0.1.0"
+defaultTargets = ["MultiFixedTrade"]
+
+[[require]]
+name = "multi_placements"
+path = "../lean_v40_placements"
+
+[[lean_lib]]
+name = "MultiFixedTrade"
+leanOptions = { warningAsError = true }

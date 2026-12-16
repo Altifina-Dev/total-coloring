@@ -1,0 +1,11 @@
+name = "multi_sides"
+version = "0.1.0"
+defaultTargets = ["MultiSide"]
+
+[[require]]
+name = "multi_trades"
+path = "../lean_v40_trades"
+
+[[lean_lib]]
+name = "MultiSide"
+leanOptions = { warningAsError = true }

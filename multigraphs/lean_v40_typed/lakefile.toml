@@ -1,0 +1,11 @@
+name = "multi_typed"
+version = "0.1.0"
+defaultTargets = ["MultiType"]
+
+[[require]]
+name = "multi_slots"
+path = "../lean_v40_slots"
+
+[[lean_lib]]
+name = "MultiType"
+leanOptions = { warningAsError = true }

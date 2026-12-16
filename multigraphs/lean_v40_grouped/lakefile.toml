@@ -1,0 +1,11 @@
+name = "multi_grouped"
+version = "0.1.0"
+defaultTargets = ["MultiGrouped"]
+
+[[require]]
+name = "multi_comparison"
+path = "../lean_v40_comparison"
+
+[[lean_lib]]
+name = "MultiGrouped"
+leanOptions = { warningAsError = true }

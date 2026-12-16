@@ -1,0 +1,11 @@
+name = "multi_groups"
+version = "0.1.0"
+defaultTargets = ["MultiGroup"]
+
+[[require]]
+name = "multi_late"
+path = "../lean_v40_late"
+
+[[lean_lib]]
+name = "MultiGroup"
+leanOptions = { warningAsError = true }

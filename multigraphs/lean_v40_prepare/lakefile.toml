@@ -1,0 +1,11 @@
+name = "multi_prepare"
+version = "0.1.0"
+defaultTargets = ["MultiPrepare"]
+
+[[require]]
+name = "multi_grouped"
+path = "../lean_v40_grouped"
+
+[[lean_lib]]
+name = "MultiPrepare"
+leanOptions = { warningAsError = true }

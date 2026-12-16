@@ -1,0 +1,17 @@
+import MultiInputs.AllTests
+import MultiInputs.Conditions
+import MultiInputs.Double
+import MultiInputs.Estimates
+import MultiInputs.Goal
+import MultiInputs.Matched
+import MultiInputs.Pad
+import MultiInputs.PadSize
+import MultiInputs.Paired
+import MultiInputs.Regular
+import MultiInputs.Run
+import MultiInputs.Scale
+import MultiInputs.Shore
+import MultiInputs.ShorePush
+import MultiInputs.Theorem
+import MultiInputs.Volume
+import MultiInputs.Weights

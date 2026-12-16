@@ -1,0 +1,11 @@
+name = "multi_probability"
+version = "0.1.0"
+defaultTargets = ["MultiProbability"]
+
+[[require]]
+name = "multi_balance"
+path = "../lean_v40_balance"
+
+[[lean_lib]]
+name = "MultiProbability"
+leanOptions = { warningAsError = true }

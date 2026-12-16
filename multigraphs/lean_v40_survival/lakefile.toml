@@ -1,0 +1,11 @@
+name = "multi_survival"
+version = "0.1.0"
+defaultTargets = ["MultiSurvive"]
+
+[[require]]
+name = "multi_attach"
+path = "../lean_v40_attach"
+
+[[lean_lib]]
+name = "MultiSurvive"
+leanOptions = { warningAsError = true }

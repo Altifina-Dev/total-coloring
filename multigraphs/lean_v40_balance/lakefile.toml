@@ -1,0 +1,11 @@
+name = "multi_balance"
+version = "0.1.0"
+defaultTargets = ["MultiBalance"]
+
+[[require]]
+name = "multi_main"
+path = "../lean_v40_main"
+
+[[lean_lib]]
+name = "MultiBalance"
+leanOptions = { warningAsError = true }

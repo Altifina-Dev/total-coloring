@@ -1,0 +1,11 @@
+name = "multi_assembly"
+version = "0.1.0"
+defaultTargets = ["MultiAssemble"]
+
+[[require]]
+name = "multi_typed"
+path = "../lean_v40_typed"
+
+[[lean_lib]]
+name = "MultiAssemble"
+leanOptions = { warningAsError = true }

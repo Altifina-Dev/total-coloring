@@ -1,0 +1,11 @@
+name = "multi_main"
+version = "0.1.0"
+defaultTargets = ["MultiMain"]
+
+[[require]]
+name = "multi_stages"
+path = "../lean_v40_stages"
+
+[[lean_lib]]
+name = "MultiMain"
+leanOptions = { warningAsError = true }

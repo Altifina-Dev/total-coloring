@@ -1,0 +1,11 @@
+name = "multi_paths"
+version = "0.1.0"
+defaultTargets = ["MultiPath"]
+
+[[require]]
+name = "multi_cuts"
+path = "../lean_v40_cuts"
+
+[[lean_lib]]
+name = "MultiPath"
+leanOptions = { warningAsError = true }

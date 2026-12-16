@@ -1,0 +1,11 @@
+name = "multi_switch"
+version = "0.1.0"
+defaultTargets = ["MultiSwitch"]
+
+[[require]]
+name = "multi_restore"
+path = "../lean_v40_restore"
+
+[[lean_lib]]
+name = "MultiSwitch"
+leanOptions = { warningAsError = true }

@@ -1,0 +1,11 @@
+name = "multi_entry"
+version = "0.1.0"
+defaultTargets = ["MultiEntry"]
+
+[[require]]
+name = "multi_copies"
+path = "../lean_v40_copies"
+
+[[lean_lib]]
+name = "MultiEntry"
+leanOptions = { warningAsError = true }

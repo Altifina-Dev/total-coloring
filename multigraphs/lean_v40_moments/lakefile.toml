@@ -1,0 +1,11 @@
+name = "multi_moments"
+version = "0.1.0"
+defaultTargets = ["MultiMoments"]
+
+[[require]]
+name = "multi_probability"
+path = "../lean_v40_probability"
+
+[[lean_lib]]
+name = "MultiMoments"
+leanOptions = { warningAsError = true }

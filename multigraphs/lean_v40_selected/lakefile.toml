@@ -1,0 +1,11 @@
+name = "multi_selected"
+version = "0.1.0"
+defaultTargets = ["MultiSelected"]
+
+[[require]]
+name = "multi_holders"
+path = "../lean_v40_holders"
+
+[[lean_lib]]
+name = "MultiSelected"
+leanOptions = { warningAsError = true }

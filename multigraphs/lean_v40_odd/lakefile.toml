@@ -1,0 +1,11 @@
+name = "multi_odd"
+version = "0.1.0"
+defaultTargets = ["MultiOdd"]
+
+[[require]]
+name = "multi_groups"
+path = "../lean_v40_groups"
+
+[[lean_lib]]
+name = "MultiOdd"
+leanOptions = { warningAsError = true }

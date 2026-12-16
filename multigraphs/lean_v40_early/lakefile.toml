@@ -1,0 +1,11 @@
+name = "multi_early"
+version = "0.1.0"
+defaultTargets = ["MultiEarly"]
+
+[[require]]
+name = "multi_pick"
+path = "../lean_v40_pick"
+
+[[lean_lib]]
+name = "MultiEarly"
+leanOptions = { warningAsError = true }

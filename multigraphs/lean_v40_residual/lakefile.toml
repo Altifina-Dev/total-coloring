@@ -1,0 +1,11 @@
+name = "multi_residual"
+version = "0.1.0"
+defaultTargets = ["MultiResidual"]
+
+[[require]]
+name = "multi_tests"
+path = "../lean_v40_tests"
+
+[[lean_lib]]
+name = "MultiResidual"
+leanOptions = { warningAsError = true }

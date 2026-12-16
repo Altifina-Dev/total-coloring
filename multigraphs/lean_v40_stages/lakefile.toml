@@ -1,0 +1,11 @@
+name = "multi_stages"
+version = "0.1.0"
+defaultTargets = ["MultiStages"]
+
+[[require]]
+name = "multi_total_next"
+path = "../lean_v40_next"
+
+[[lean_lib]]
+name = "MultiStages"
+leanOptions = { warningAsError = true }

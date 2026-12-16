@@ -1,0 +1,11 @@
+name = "multi_total_next"
+version = "0.1.0"
+defaultTargets = ["MultiTotalNext"]
+
+[[require]]
+name = "multi_total"
+path = "../lean_v40"
+
+[[lean_lib]]
+name = "MultiTotalNext"
+leanOptions = { warningAsError = true }

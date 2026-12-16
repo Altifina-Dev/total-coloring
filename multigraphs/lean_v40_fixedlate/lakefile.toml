@@ -1,0 +1,11 @@
+name = "multi_fixedlate"
+version = "0.1.0"
+defaultTargets = ["MultiFinal"]
+
+[[require]]
+name = "multi_owners"
+path = "../lean_v40_owners"
+
+[[lean_lib]]
+name = "MultiFinal"
+leanOptions = { warningAsError = true }

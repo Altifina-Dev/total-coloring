@@ -1,0 +1,11 @@
+name = "multi_pick"
+version = "0.1.0"
+defaultTargets = ["MultiPick"]
+
+[[require]]
+name = "multi_moving"
+path = "../lean_v40_moving"
+
+[[lean_lib]]
+name = "MultiPick"
+leanOptions = { warningAsError = true }

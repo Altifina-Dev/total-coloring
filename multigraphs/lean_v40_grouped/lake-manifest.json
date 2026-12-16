@@ -1,0 +1,474 @@
+{
+  "version": "1.2.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "dir": "../lean_v40_comparison",
+      "name": "multi_comparison",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": false
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_factors",
+      "name": "multi_factors",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_groupbalance",
+      "name": "multi_groupbalance",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_rounding",
+      "name": "multi_rounding",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_distribution",
+      "name": "multi_distribution",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_split",
+      "name": "multi_split",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_assembly",
+      "name": "multi_assembly",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_typed",
+      "name": "multi_typed",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_slots",
+      "name": "multi_slots",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_incidence",
+      "name": "multi_incidence",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_sides",
+      "name": "multi_sides",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_trades",
+      "name": "multi_trades",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_fixedlate",
+      "name": "multi_fixedlate",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_owners",
+      "name": "multi_owners",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_division",
+      "name": "multi_division",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_survival",
+      "name": "multi_survival",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_attach",
+      "name": "multi_attach",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_odd",
+      "name": "multi_odd",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_groups",
+      "name": "multi_groups",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_late",
+      "name": "multi_late",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_recolor",
+      "name": "multi_recolor",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_selected",
+      "name": "multi_selected",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_holders",
+      "name": "multi_holders",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_transfers",
+      "name": "multi_transfers",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_paths",
+      "name": "multi_paths",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_cuts",
+      "name": "multi_cuts",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_reserve",
+      "name": "multi_reserve",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_steps",
+      "name": "multi_steps",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_walks",
+      "name": "multi_walks",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_moments",
+      "name": "multi_moments",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_probability",
+      "name": "multi_probability",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_balance",
+      "name": "multi_balance",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_main",
+      "name": "multi_main",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_stages",
+      "name": "multi_stages",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40_next",
+      "name": "multi_total_next",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../lean_v40",
+      "name": "multi_total",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "dir": "../../lean",
+      "name": "total_coloring",
+      "scope": "",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "url": "https://github.com/Altifina-Dev/conformability-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "82218031cd5cddf7e9720061a0f56093ab61151a",
+      "name": "conformability",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "82218031cd5cddf7e9720061a0f56093ab61151a",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/Altifina-Dev/overfull-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "318aa42fafb03caed4bfacd8c680791283c40fe3",
+      "name": "overfull",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "318aa42fafb03caed4bfacd8c680791283c40fe3",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "e928b72544873815af278d38681b31c0293588e3",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "355695d523e41d0554926416cba2a2b3544fbbc9",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.34.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "multi_grouped",
+  "lakeDir": ".lake",
+  "fixedToolchain": false
+}

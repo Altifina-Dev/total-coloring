@@ -1,0 +1,11 @@
+name = "multi_projection"
+version = "0.1.0"
+defaultTargets = ["MultiProjection"]
+
+[[require]]
+name = "multi_iteration"
+path = "../lean_v40_iteration"
+
+[[lean_lib]]
+name = "MultiProjection"
+leanOptions = { warningAsError = true }

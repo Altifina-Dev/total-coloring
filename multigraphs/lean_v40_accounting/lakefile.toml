@@ -1,0 +1,11 @@
+name = "multi_accounting"
+version = "0.1.0"
+defaultTargets = ["MultiAccounting"]
+
+[[require]]
+name = "multi_inputs"
+path = "../lean_v40_inputs"
+
+[[lean_lib]]
+name = "MultiAccounting"
+leanOptions = { warningAsError = true }

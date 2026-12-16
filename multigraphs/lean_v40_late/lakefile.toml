@@ -1,0 +1,11 @@
+name = "multi_late"
+version = "0.1.0"
+defaultTargets = ["MultiLate"]
+
+[[require]]
+name = "multi_recolor"
+path = "../lean_v40_recolor"
+
+[[lean_lib]]
+name = "MultiLate"
+leanOptions = { warningAsError = true }

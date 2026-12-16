@@ -1,0 +1,11 @@
+name = "multi_split"
+version = "0.1.0"
+defaultTargets = ["MultiSplit"]
+
+[[require]]
+name = "multi_assembly"
+path = "../lean_v40_assembly"
+
+[[lean_lib]]
+name = "MultiSplit"
+leanOptions = { warningAsError = true }

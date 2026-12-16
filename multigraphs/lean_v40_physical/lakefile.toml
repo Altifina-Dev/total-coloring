@@ -1,0 +1,11 @@
+name = "multi_physical"
+version = "0.1.0"
+defaultTargets = ["MultiPhysical"]
+
+[[require]]
+name = "multi_expand"
+path = "../lean_v40_expand"
+
+[[lean_lib]]
+name = "MultiPhysical"
+leanOptions = { warningAsError = true }

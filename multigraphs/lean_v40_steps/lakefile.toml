@@ -1,0 +1,11 @@
+name = "multi_steps"
+version = "0.1.0"
+defaultTargets = ["MultiStep"]
+
+[[require]]
+name = "multi_walks"
+path = "../lean_v40_walks"
+
+[[lean_lib]]
+name = "MultiStep"
+leanOptions = { warningAsError = true }
